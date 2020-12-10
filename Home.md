@@ -1,1 +1,1 @@
-Welcome to the docs wiki!
+[Authoring articles](Authoring-articles)
