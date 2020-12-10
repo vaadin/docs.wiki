@@ -1,5 +1,3 @@
-# Authoring articles
-
 Articles are written in AsciiDoc. See the [AsciiDoc User Manual](https://asciidoctor.org/docs/user-manual/#basic-document-anatomy) for a comprehensive guide how to format content.
 
 Articles need to define front matter, and some visible content (like a heading) in order for them to become visible in the documentation.
