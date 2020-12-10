@@ -1,5 +1,3 @@
-# Writing style guideline checks
-
 To run the writing guideline checks locally, you need to install [Asciidoctor](https://asciidoctor.org/#installation) and [Vale](https://docs.errata.ai/vale/install), and install the Vale plugin/extension for your preferred editor:
 
 - VS Code: [vale-vscode](https://github.com/errata-ai/vale-vscode)
