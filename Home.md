@@ -1,3 +1,3 @@
 [Authoring articles](Authoring-articles)
 
-[Writing style guideline checks (Vale linter setup)](Writing-style-guideline-checks-(Vale-linter-setup))
+[Writing style guide checks](Writing-style-guide-checks)
