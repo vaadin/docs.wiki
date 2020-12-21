@@ -1,4 +1,6 @@
-To run the writing guideline checks locally, you need to install [Asciidoctor](https://asciidoctor.org/#installation) and [Vale](https://docs.errata.ai/vale/install), and install the Vale plugin/extension for your preferred editor:
+# Vale
+
+To run the writing guideline checks locally, you need to install [Asciidoctor](https://asciidoctor.org/#installation) and [Vale](https://docs.errata.ai/vale/install), and install a plugin/extension for your preferred editor:
 
 - VS Code: [vale-vscode](https://github.com/errata-ai/vale-vscode)
 - Atom: [atomic-vale](https://github.com/TimKam/atomic-vale)
@@ -18,3 +20,12 @@ pass:[<!-- vale Vale.Terms = NO -->]
 This content will not produce errors or warnings for the Vale.Terms checks.
 pass:[<!-- vale Vale.Terms = YES -->]
 ```
+
+
+# Alex
+
+Install a [Alex](https://alexjs.com) plugin/extension for your preferred editor:
+
+- VS Code: [vscode-alex](https://github.com/shinnn/vscode-alex)
+- Atom: [linter-alex](https://atom.io/packages/linter-alex)
+
