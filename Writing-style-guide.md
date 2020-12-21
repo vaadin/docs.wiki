@@ -1,6 +1,6 @@
 For technical instructions, see [Authoring articles](https://github.com/vaadin/docs/wiki/Authoring-articles)
 
-Most writing style guidelines are covered by the Vale and Alex linters, which are automatically run for all pull request. You can also configure them locally, to get immediate feedback while writing articles. See [Writing style guideline checks](https://github.com/vaadin/docs/wiki/Writing-style-guideline-checks-(Vale-and-Alex)) for instructions.
+Most writing style guidelines are covered by the Vale and Alex linters, which are automatically run for all pull request. You can also configure them locally, to get immediate feedback while writing articles. See [Writing style guide checks](https://github.com/vaadin/docs/wiki/Writing-style-guide-checks) for instructions.
 
 The following guidelines are not covered by the automated checks.
 
