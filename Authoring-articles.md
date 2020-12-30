@@ -1,5 +1,7 @@
 Articles are written in AsciiDoc. See the [AsciiDoc User Manual](https://asciidoctor.org/docs/user-manual/#basic-document-anatomy) for a comprehensive guide how to format content.
 
+## Article content
+
 Articles need to define front matter, and some visible content (like a heading) in order for them to become visible in the documentation.
 
 In the front matter:
@@ -48,4 +50,25 @@ order: 20
 title: Folder B
 order: 10
 ---
+```
+
+## Indicating new and deprecated features
+
+Indicate new features with `[role="since:com.vaadin:vaadin@V{version number}"]` and deprecated features with `[role="deprecated:com.vaadin:vaadin@V{version number}"]`.
+
+Example: 
+
+```
+[role="since:com.vaadin:vaadin@V32]
+== Feature section
+You can mark an entire article section.
+
+You can mark arbitrary blocks of content using an “open block”:
+
+[role="since:com.vaadin:vaadin@V33]
+--
+Add any Asciidoc content in here.
+--
+
+You can also mark [role="deprecated:com.vaadin:vaadin@V15]#words# within a sentence.
 ```
