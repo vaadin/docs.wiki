@@ -56,6 +56,8 @@ order: 10
 
 Indicate new features with `[role="since:com.vaadin:vaadin@V{version number}"]` and deprecated features with `[role="deprecated:com.vaadin:vaadin@V{version number}"]`.
 
+This only works, if the documentation project contains a `pom.xml` file, meaning, it is a Vaadin application project.
+
 Example: 
 
 ```
