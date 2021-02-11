@@ -2,8 +2,8 @@
 
 **DO**
 ```asciidoc
-[WARNING]
 .Vaadin endpoints depend on Spring Boot auto configuration.
+[WARNING]
 They do not work if the auto configuration is disabled, for example, when you use `@EnableWebMvc`.
 ```
 ![admonition-without-a-title](https://user-images.githubusercontent.com/22416150/107651598-5c9bd280-6c88-11eb-9895-ce8171969c47.png)
